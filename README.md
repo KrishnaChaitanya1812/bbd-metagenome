@@ -1,55 +1,61 @@
-# The Metagenome of Black Band Disease
+# Black Band Disease – Metagenomic Analysis
 
-<!--
-This README is the front page of your repository on GitHub. Replace this
-template text with your own introduction. A few sentences is enough: what
-the data are, what you did with them and what you found.
--->
+**MB5370 – Techniques in Marine Science 1**  
+James Cook University | 2026  
+Krishna Chaitanya Arugonda
 
-Assembly, binning and functional analysis of a nanopore metagenome from black band disease (BBD) on the coral *Acropora hyacinthus*, done for [Workshop 4](https://mb5370.bioinformatics.guide/workshop4.html) of the MB5370 Marine Genomics module.
+## Overview
 
-## Analysis
+This project explores the microbial community associated with Black Band Disease (BBD) in the coral *Acropora hyacinthus* using Nanopore metagenomic sequencing data.
 
-<!--
-Each link opens the knitted version of one RMarkdown file. Knit each .Rmd,
-then add both the .md file and its _files folder (if there is one) to git.
--->
+The project was undertaken as part of Workshop 4 of the Marine Genomics module. It introduced me to the different stages of metagenomic analysis, from genome assembly to the identification of potential metabolic pathways.
 
-1. [Assembly](01_assembly.md)
-2. [Binning](02_binning.md)
-3. [Bin quality](03_bin_quality.md)
-4. [Taxonomy](04_taxonomy.md)
-5. [Gene annotation](05_gene_annotation.md)
-6. [Metabolic pathways](06_metabolic_pathways.md)
+## Analysis Workflow
 
-## Repository layout
+| Stage | Tool | Analysis |
+|---|---|---|
+| 1 | Flye | Genome assembly |
+| 2 | MetaBAT2 | Metagenomic binning |
+| 3 | CheckM | Genome completeness and contamination |
+| 4 | GTDB-Tk | Taxonomic classification |
+| 5 | Prokka | Gene annotation |
+| 6 | MinPath | Metabolic pathway reconstruction |
 
-Each step has a numbered RMarkdown file at the top of the repository and a folder where its commands are run.
+## Repository Contents
 
-| Step | Notes | Folder | Tool |
-| --- | --- | --- | --- |
-| Assembly | `01_assembly.Rmd` | `flye/` | Flye |
-| Binning | `02_binning.Rmd` | `metabat/` | MetaBAT 2 |
-| Bin quality | `03_bin_quality.Rmd` | `checkm/` | CheckM |
-| Taxonomy | `04_taxonomy.Rmd` | `gtdbtk/` | GTDB-Tk |
-| Gene annotation | `05_gene_annotation.Rmd` | `prokka/` | Prokka |
-| Metabolic pathways | `06_metabolic_pathways.Rmd` | `minpath/` | MinPath |
+- [Genome assembly](01_assembly.Rmd)
+- [Metagenomic binning](02_binning.Rmd)
+- [Genome quality assessment](03_bin_quality.Rmd)
+- [Taxonomic classification](04_taxonomy.Rmd)
+- [Gene annotation](05_gene_annotation.Rmd)
+- [Metabolic pathways](06_metabolic_pathways.Rmd)
 
-`index.Rmd` joins all six steps into one web page. Knit it to make `index.html`.
+## Published Report
 
-<!--
-Notes on working in this repository (you can delete this once you've read it):
+[View the Black Band Disease analysis report](https://krishnachaitanya1812.github.io/MarineGenomics/)
 
-- Every folder the analysis needs is already here, so you won't need mkdir.
-  If a command complains that a folder doesn't exist, run pwd to check where
-  you are.
-- Run commands in the Terminal, then copy them into a bash chunk in the
-  matching .Rmd. Knitting shows bash chunks but doesn't run them again, so
-  long jobs and sbatch submissions won't be repeated.
-- R chunks run from the top of the repository, so give paths like
-  checkm/checkm_results_bbd.txt.
-- Git ignores everything inside the analysis folders except shell scripts
-  and small summary tables (.txt and .tsv files) saved directly in the
-  folder. Reads, assemblies and bins are far too big for git. Never use
-  git add -f to get around this.
--->
+## Related Repositories
+
+- [Marine Genomics overview](https://github.com/KrishnaChaitanya1812/MarineGenomics)
+- [Marine Genomics Workshops 1–3](https://github.com/KrishnaChaitanya1812/mb5370-workshops)
+
+## Skills Developed
+
+Through this project, I gained practical experience in:
+
+- Linux and command-line bioinformatics
+- Metagenomic sequence analysis
+- Genome assembly and binning
+- Genome quality assessment
+- Microbial taxonomy and functional annotation
+- Scientific reporting using R Markdown
+
+## Limitations
+
+Genome completeness, contamination and database coverage can influence the interpretation of metagenomic results. Predicted metabolic pathways indicate potential microbial functions rather than directly measured metabolic activity.
+
+## Acknowledgements
+
+The original repository structure, datasets and analytical workflow were provided through the MB5370 Marine Genomics module at James Cook University.
+
+This repository documents my work using these teaching resources.
